@@ -1,6 +1,10 @@
 Welcome to the disk wiki!
 
-### # disk is a package for creating partitions with disk partitions you can create quickly and easily .disco is an alternative to cfdisk!
+### the disc came when installed the linux arch, the installation did not work
+### I was devastated by the arch linux, I had installed it before ..... unfortunately had to abandon
+### I decided to write a competitor to arch linux, thus was born the disk :)
+
+### disk is a package for creating partitions with disk partitions you can create quickly and easily .disco is an alternative to cfdisk!
 
 > the disc has been created to compete with fdisk
 
