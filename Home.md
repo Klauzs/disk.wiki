@@ -1,6 +1,6 @@
 Welcome to the disk wiki!
 
-# disk is a package for creating partitions with disk partitions you can create quickly and easily .disco is an alternative to cfdisk!
+### # disk is a package for creating partitions with disk partitions you can create quickly and easily .disco is an alternative to cfdisk!
 
 > the disc has been created to compete with fdisk
 
